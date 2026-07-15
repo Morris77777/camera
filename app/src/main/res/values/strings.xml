@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">多摄合成</string>
+    <string name="title">MultiCamera · 前后视合成</string>
+
+    <string name="hint_custom_text">自定义水印文字</string>
+    <string name="hint_logo_text">Logo 文字 (≤4 字)</string>
+
+    <string name="btn_capture">同步拍照合成</string>
+    <string name="btn_gallery">相册</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_save">保存到相册</string>
+    <string name="btn_share">分享</string>
+    <string name="btn_back_camera">后视</string>
+    <string name="btn_front_camera">前视</string>
+
+    <string name="section_camera">摄像头选择</string>
+    <string name="section_watermark">水印设置</string>
+    <string name="section_preview">合成预览</string>
+
+    <string name="msg_no_camera">未发现可用摄像头</string>
+    <string name="msg_capturing">正在同时打开多个摄像头拍照…</string>
+    <string name="msg_composing">正在合成图像并加水印…</string>
+    <string name="msg_saved">已保存到相册：%1$s</string>
+    <string name="msg_save_failed">保存失败：%1$s</string>
+    <string name="msg_perm_required">需要相机和定位权限才能继续</string>
+    <string name="msg_capture_failed">部分摄像头拍照失败：%1$s</string>
+
+    <string name="lbl_front">前视</string>
+    <string name="lbl_back">后视</string>
+    <string name="lbl_external">外置</string>
+    <string name="lbl_unknown">未知</string>
+    <string name="lbl_logical">(多摄组合)</string>
+
+    <string name="toggle_location">水印显示位置</string>
+    <string name="toggle_grid">三分构图线</string>
+    <string name="toggle_label">显示镜头标签</string>
+
+    <string name="default_logo_text">前后视</string>
+    <string name="default_title_text">MultiCamera</string>
+</resources>
